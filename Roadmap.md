@@ -1,0 +1,3 @@
+- Implement a prototype
+- Write a formal spec/design document
+- Write, prove and/or test properties
