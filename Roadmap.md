@@ -3,7 +3,7 @@
    1. :heavy_check_mark: Split logic between header and body 
    1. :heavy_check_mark: Incorporate stability of events
    1. :heavy_check_mark: Simplification of current implementation based on gained insight
-1. Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.
+1. :hammer: Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.
 1. Update voting threshold analysis in the paper.
 1. Implement tallying
 1. [Remove the SIP from the commit signal](https://github.com/input-output-hk/decentralized-software-updates/issues/37)
