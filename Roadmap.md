@@ -1,9 +1,10 @@
 1. :heavy_check_mark: First iteration of update rules up to votes, without tallying.
-1. Refactor first iteration of update rules:
+1. :heavy_check_mark: Refactor first iteration of update rules:
    1. :heavy_check_mark: Split logic between header and body 
    1. Incorporate stability of events
    1. Simplification of current implementation based on gained insight
 1. Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.
+1. Update voting threshold analysis in the paper.
 1. Implement tallying
 1. [Remove the SIP from the commit signal](https://github.com/input-output-hk/decentralized-software-updates/issues/37)
 1. [Abstract away crypto](https://github.com/input-output-hk/decentralized-software-updates/issues/30)
