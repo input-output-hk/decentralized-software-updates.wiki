@@ -6,6 +6,7 @@
 1. :hammer: Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.
 1. Update voting threshold analysis in the paper.
 1. Implement tallying
+1. Define properties of the Ideation phase
 1. [Remove the SIP from the commit signal](https://github.com/input-output-hk/decentralized-software-updates/issues/37)
 1. [Abstract away crypto](https://github.com/input-output-hk/decentralized-software-updates/issues/30)
 1. [Finish Ideation phase implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
