@@ -1,15 +1,14 @@
-1. :heavy_check_mark: First iteration of update rules up to votes, without tallying.
-1. :heavy_check_mark: Refactor first iteration of update rules:
-   1. :heavy_check_mark: Split logic between header and body 
-   1. :heavy_check_mark: Incorporate stability of events
-   1. :heavy_check_mark: Simplification of current implementation based on gained insight
-1. :hammer: Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.
-1. Update voting threshold analysis in the paper.
-1. Implement tallying
-1. Define properties of the Ideation phase
-1. [Remove the SIP from the commit signal](https://github.com/input-output-hk/decentralized-software-updates/issues/37)
-1. [Abstract away crypto](https://github.com/input-output-hk/decentralized-software-updates/issues/30)
-1. [Finish Ideation phase implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
-1. [Finish prototype implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/32)
-1. [Write, prove and/or test properties](https://github.com/input-output-hk/decentralized-software-updates/issues/34)
+1. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
+1. :hammer: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
+1. [Finalize research paper to be the base for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/48)
+1. [Define and test properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
+1. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+1. [Define and test properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
+1. [Implement Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/60)
+1. [Define and test properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
+1. [Implement Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
+1. [Define and test properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
+1. [Implement Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
+1. [Implement second iteration of Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/65)
 1. [Write a formal spec/design document](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+1. [Test the update mechanism prototype using `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
