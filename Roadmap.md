@@ -15,6 +15,7 @@
 1. [Implement Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 1. [Define and test properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
 1. [Write a formal spec/design document - Activation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+1. Reiterate through all phases as necessary
 1. D1.2 Validation Criteria (M30, IOResearch). This deliverable will include all the validation criteria that
 will be formed for each use case.
 1. D4.3 Final Report on Architecture (M30,IBM). This deliverable covers the results on architecture of ledgers and privacy-sensitive applications that are not covered in, or are significantly
