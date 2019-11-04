@@ -1,3 +1,4 @@
+1. :heavy_check_mark: Decentralized Software Updates for Stake Based Ledger Systems - Submit research paper on FC20
 1. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
 1. :hammer: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
 1. [Define and test properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
