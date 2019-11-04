@@ -22,5 +22,6 @@ will be formed for each use case.
 modified since, D4.1 and D4.2. 
 1. Research Alignment
 1. [Test the update mechanism prototype using `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
+1. Run complete set of validation tests for the deliverable D1.3
 1. D1.3 Use Case Validation (M36, SCCEIV). This document will describe in detail the validation of
 each use case with respect to the criteria set in D1.2.
