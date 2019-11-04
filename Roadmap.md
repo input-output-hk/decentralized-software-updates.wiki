@@ -1,6 +1,6 @@
 1. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
 1. :hammer: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
-1. [Finalize research paper to be the base for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/48)
+1. [Continuous work on the research paper to be the base for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/48)
 1. [Define and test properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
 1. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 1. [Define and test properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
