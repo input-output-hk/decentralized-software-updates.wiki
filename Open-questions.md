@@ -15,4 +15,4 @@ That is, do we need to model the fact that honest party votes will be eventually
 
 # What is a realistic distribution for empty blocks?
 
-We currently generate empty blocks as frequently as empty traces are generated (about 5% of the time). Is this fine, or do we need to tune the ratio of empty blocks?
+We currently generate empty blocks as frequently as empty traces are generated (about 1% of the time). Is this fine, or do we need to tune the ratio of empty blocks?
