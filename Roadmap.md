@@ -35,8 +35,10 @@ prototyping phase.
 1. [Define properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
 8. [Implement Implementation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/60)
 9. [Write a formal spec/design document - Implementation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+
 ***Approval Phase*** 
-10. [Define properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
+
+1. [Define properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
 11. [Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 12. [Write a formal spec/design document - Approval Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
