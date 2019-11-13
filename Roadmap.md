@@ -52,11 +52,15 @@ prototyping phase.
 
 1. [Write validation criteria for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77) (D1.2 Validation Criteria (M30))
 19. [Write final report on architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78) (D4.3 Final Report on Architecture (M30))
+
 **Iteration 2: Network and Consensus**
+
 1. [Implement integration with ouroboros consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/84)
 2. [Test the update mechanism prototype using `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
+
 ***Priviledge Deliverables*** 
-22. [Write final report on validation criteria testing results](https://github.com/input-output-hk/decentralized-software-updates/issues/82) (D1.3 Use Case Validation (M36))
+
+1. [Write final report on validation criteria testing results](https://github.com/input-output-hk/decentralized-software-updates/issues/82) (D1.3 Use Case Validation (M36))
 23.  [Write final report on prototype implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/83) (D4.4 Report on Tools for Secure Ledger Systems (M36))
  
 **Iteration 3: Delegation and Treasury**
