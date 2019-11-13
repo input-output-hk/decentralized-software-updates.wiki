@@ -46,8 +46,6 @@ prototyping phase.
 1. [Define properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
 14. [Implement Activation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 15. [Write a formal spec/design document - Activation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
-16. [Implement second iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/74)
-17. [Implement third iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
 
 ***Priviledge Deliverables*** 
 
@@ -56,7 +54,7 @@ prototyping phase.
 
 **Iteration 2: Network and Consensus**
 
-1. [Implement integration with ouroboros consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/84)
+1. [Implement third iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
 2. [Test the update mechanism prototype using `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
 
 ***Priviledge Deliverables*** 
@@ -65,4 +63,4 @@ prototyping phase.
 23.  [Write final report on prototype implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/83) (D4.4 Report on Tools for Secure Ledger Systems (M36))
  
 **Iteration 3: Delegation and Treasury**
-TBD
+1. [Implement third iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/74)
