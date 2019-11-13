@@ -18,14 +18,14 @@
 
     As far as I can see:
 
-    - ~Ord~ constraints are needed because we use insert `VerKeyDSIGN
-      dsignAlgo` and `SignKeyDSIGN dsignAlgo` into maps (the latter is part
+    - ~Ord~ constraints are needed because we use insert ~VerKeyDSIGN
+      dsignAlgo~ and ~SignKeyDSIGN dsignAlgo~ into maps (the latter is part
       of a "phantom" variable). This has to change, but we'll have the same
       problem with the key hashes.
-    - Show constraints are needed because we show `VerKeyDSIGN
-      dsignAlgo` and `SignKeyDSIGN dsignAlgo`.
-    - HasTypeReps constrains are needed because we make use of the `size`
-      function, and the block type now incorporates a `dsingAlgo` parameter.
+    - ~Show~ constraints are needed because we show ~VerKeyDSIGN
+      dsignAlgo~ and ~SignKeyDSIGN dsignAlgo~.
+    - ~HasTypeReps~ constrains are needed because we make use of the ~size~
+      function, and the block type now incorporates a ~dsingAlgo~ parameter.
 *** Deriving instances
 
     Changing ~Env~ by ~Env hashAlgo dsignAlgo~ requires:
