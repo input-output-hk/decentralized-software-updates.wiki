@@ -1,0 +1,39 @@
+* Current problems when changing the STS rules
+
+*** Environment and State changes propagated everywhere
+
+    Change something at the lower level STS and it'd propagate to the STS's
+    the former.
+
+    See the propagation of the changes in [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-8d9c477ca2ff0b40ca6b0c4d1728d3fcR94][wssips]].
+
+*** HasTypeReps instances constraints explosion
+    [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-dfc15106b5c0fb05b13b557d8475cfa5R114][See this example]].
+
+    We use the block ~size~ in the STS, so that means we propagate the
+    ~HasTypeReps~ constraints to every type that conforms a block.
+
+*** STS instances constraints explosion
+    [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-dfc15106b5c0fb05b13b557d8475cfa5R137][See this for instance]].
+
+    As far as I can see:
+
+    - ~Ord~ constraints are needed because we use insert `VerKeyDSIGN
+      dsignAlgo` and `SignKeyDSIGN dsignAlgo` into maps (the latter is part
+      of a "phantom" variable). This has to change, but we'll have the same
+      problem with the key hashes.
+    - Show constraints are needed because we show `VerKeyDSIGN
+      dsignAlgo` and `SignKeyDSIGN dsignAlgo`.
+    - HasTypeReps constrains are needed because we make use of the `size`
+      function, and the block type now incorporates a `dsingAlgo` parameter.
+*** Deriving instances
+
+    Changing ~Env~ by ~Env hashAlgo dsignAlgo~ requires:
+
+    #+BEGIN_SRC haskell
+      deriving instance
+        (Eq (VerKeyDSIGN dsignAlgo), Eq (SignKeyDSIGN dsignAlgo)) => Eq (Env hashAlgo dsignAlgo)
+
+      deriving instance
+        (Show (VerKeyDSIGN dsignAlgo), Show (SignKeyDSIGN dsignAlgo)) => Show (Env hashAlgo dsignAlgo)
+    #+END_SRC
