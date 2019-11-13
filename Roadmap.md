@@ -54,7 +54,7 @@ prototyping phase.
 
 **Iteration 2: Network and Consensus**
 
-1. [Implement third iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
+1. [Implement second iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
 2. [Test the update mechanism prototype using `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
 
 ***Priviledge Deliverables*** 
