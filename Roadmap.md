@@ -10,8 +10,8 @@ The roadmap is defined along the four phases in the lifecycle of a software upda
 At the moment there are two research tracks that run in parallel with the
 implementation work carried out in this repository:
 
-- Secure activations of changes based on a weaker set of  assumptions (not requiring the updated ledger to have the same common-prefix and chain-growth parameters as the original one)
-- Incentive scheme for delegation, which will be developed during the integration with the Treasury system.
+- Integration with the Treasury system. Common approaches like the delegation to experts will be identified and research proposals will be integrated. Other open issues such as an incentive scheme to support the delegation will be jointly worked.
+- Secure activations of ledger changes based on a weaker set of  assumptions (not requiring the updated ledger to have the same common-prefix and chain-growth parameters as the original one)
 
 As the reseach progresses we will incorporate its result into our prototype,
 and conversely, inform the reserachers of any insight gained during the
