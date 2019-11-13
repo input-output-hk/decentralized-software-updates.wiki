@@ -24,26 +24,33 @@ prototyping phase.
     2. [Prototype integration with consensus as a preparatory investgative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
  
 ***Ideation Phase***
-3. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
+
+1. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
 4. [Define and test properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
 5. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 6. [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+
 ***Implementation Phase*** 
-7. [Define properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
+
+1. [Define properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
 8. [Implement Implementation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/60)
 9. [Write a formal spec/design document - Implementation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 ***Approval Phase*** 
 10. [Define properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
 11. [Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 12. [Write a formal spec/design document - Approval Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+
 ***Activation Phase*** 
-13. [Define properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
+
+1. [Define properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
 14. [Implement Activation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 15. [Write a formal spec/design document - Activation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 16. [Implement second iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/74)
 17. [Implement third iteration of the update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
+
 ***Priviledge Deliverables*** 
-18. [Write validation criteria for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77) (D1.2 Validation Criteria (M30))
+
+1. [Write validation criteria for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77) (D1.2 Validation Criteria (M30))
 19. [Write final report on architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78) (D4.3 Final Report on Architecture (M30))
 **Iteration 2: Network and Consensus**
 1. [Implement integration with ouroboros consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/84)
