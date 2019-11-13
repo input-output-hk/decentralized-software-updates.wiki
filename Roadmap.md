@@ -19,9 +19,8 @@ prototyping phase.
 
 **Iteration 1: Priviledge Delivery** 
 1. :heavy_check_mark: Decentralized Software Updates for Stake Based Ledger Systems - Submit research paper on FC20
-2. Technical debt
-    1. :heavy_check_mark: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
-    2. [Prototype integration with consensus as a preparatory investgative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
+1. :heavy_check_mark: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
+2. [Prototype integration with consensus as a preparatory investgative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
  
 ***Ideation Phase***
 
