@@ -2,8 +2,7 @@
 
 *** Environment and State changes propagated everywhere
 
-    Change something at the lower level STS and it'd propagate to the STS's
-    the former.
+    Change something at the lower level STS and it'd propagate to the STS's that use the former.
 
     See the propagation of the changes in [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-8d9c477ca2ff0b40ca6b0c4d1728d3fcR94][wssips]].
 
