@@ -1,0 +1,8 @@
+Properties that the update mechanism should satisfy.
+
+
+
+* Protection against DoS for the update payload
+
+  Honest parties should not be prevented from submitting update payload by
+  dishonest parties.
