@@ -1,4 +1,6 @@
-* Current problems when changing the STS rules
+* Maintainability problems the STS rules that were addressed
+
+The problems described here were addressed in [[https://github.com/input-output-hk/decentralized-software-updates/pull/85][this PR]]. We enumerate the maintainability problems we faced in the past and outline briefly the solutions adopted, so that it can be used for future reference.
 
 *** Environment and State changes propagated everywhere
 
