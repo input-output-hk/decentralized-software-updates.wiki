@@ -1,18 +1,35 @@
 * Maintainability problems the STS rules that were addressed
 
-The problems described here were addressed in [[https://github.com/input-output-hk/decentralized-software-updates/pull/85][this PR]]. We enumerate the maintainability problems we faced in the past and outline briefly the solutions adopted, so that it can be used for future reference.
+  The problems described here were addressed in [[https://github.com/input-output-hk/decentralized-software-updates/pull/85][this PR]]. We enumerate the
+  maintainability problems we faced in the past and outline briefly the
+  solutions adopted, so that it can be used for future reference.
 
 *** Environment and State changes propagated everywhere
 
-    Change something at the lower level STS and it'd propagate to the STS's that use the former.
+    Change something at the lower level STS and it'd propagate to the STS's
+    that use the former.
 
     See the propagation of the changes in [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-8d9c477ca2ff0b40ca6b0c4d1728d3fcR94][wssips]].
+
+***** Solution
+
+      Use ~newtype~s for the types of state variables. In this way, we reduce
+      the number of required changes if the types of the state variables
+      change. In addition by using ~newtype~s we were able to introduce better
+      abstractions for operations on the state variables.
 
 *** HasTypeReps instances constraints explosion
     [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-dfc15106b5c0fb05b13b557d8475cfa5R114][See this example]].
 
     We use the block ~size~ in the STS, so that means we propagate the
     ~HasTypeReps~ constraints to every type that conforms a block.
+
+***** Solution
+
+      Abstract over the notion of size using a ~Sizeable~ class. ~HasTypeReps~
+      (and ~AbstractSize~) is a particular implementation that is used at
+      testing only.
+
 
 *** STS instances constraints explosion
     [[https://github.com/input-output-hk/decentralized-software-updates/pull/80/files#diff-dfc15106b5c0fb05b13b557d8475cfa5R137][See this for instance]].
@@ -27,6 +44,13 @@ The problems described here were addressed in [[https://github.com/input-output-
       dsignAlgo~ and ~SignKeyDSIGN dsignAlgo~.
     - ~HasTypeReps~ constrains are needed because we make use of the ~size~
       function, and the block type now incorporates a ~dsingAlgo~ parameter.
+
+***** Solution
+
+      Use different classes such as ~Hashable~ and ~HasSigningScheme~. This
+      means that we are now able to use the stock deriving mechanism in more
+      places. The use of ~QuantifiedConstraints~ helped a lot as well.
+
 *** Deriving instances
 
     Changing ~Env~ by ~Env hashAlgo dsignAlgo~ requires:
@@ -38,3 +62,9 @@ The problems described here were addressed in [[https://github.com/input-output-
       deriving instance
         (Show (VerKeyDSIGN dsignAlgo), Show (SignKeyDSIGN dsignAlgo)) => Show (Env hashAlgo dsignAlgo)
     #+END_SRC
+
+
+***** Solution
+
+      We use a single type variable now to use as a "provider" of hash, and
+      signing and verification.
