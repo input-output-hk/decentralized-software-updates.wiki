@@ -1,14 +1,57 @@
 Questions and answers regarding the design of the update mechanism.
 
-* Should votes be allowed on non-active update proposal
-  What happens with votes on non-active or rejected update proposals? It
-  seems that allowing it should be innocuous, whereas forbidding it might
-  make the system more complex for end users (when voting one needs to
-  *predict* the state of the SIP, which might not be even possible).
+* Do we need to run two set of ledger rules upon update activation?
+
+  In the research paper it is stated if we are updating from a set of ledger
+  rules ~R1~ to a set of rules ~R2~ then we need to:
+
+  - find a common block from which the new ledger will start.
+  - run rules ~R1~ and ~R2~ in parallel for a period of time.
+
+
+  Here are some arguments on why this is needed:
+
+  #+BEGIN_QUOTE
+  We need to account for the stabilization of the signal messages and then we
+  reach the state where sufficient honest stake has upgraded. But alas, this is
+  not enough to activate. It is enough to say that the new chain will be secure
+  but it does not guarantee that the new chain incorporates the old chain (so
+  the properties of liveness and persistence will continue to hold after the
+  upgrade). So we have a parallel run of the old and new chains, until all
+  parties agree on a common genesis block for the new chain. So there is a
+  state where L2 starts to run in parallel with L1 and a state where L1 is
+  abandoned.
+
+  This has to do with the basic property of persistence. For a ledger to be
+  secure it must have the properties of liveness and persistence. Persistence
+  guarantees that all parties "see" the same order of transactions. This simply
+  means that when we move to the updated ledger L2, the order of transactions
+  that we saw in L1 (the old chain) should stay the same in L2, i.e., L2
+  continues to grow L1. Imagine that an adversary might start building his own
+  order of transactions on the new chain L2 (e.g., doing a double spending)
+  before everybody else and at the right moment he launches his order as the
+  legitimate order of Txs in L2. In that case L2 will not have the same order
+  of Txs as L1 (no persistence property) and a double spending will take place.
+  By demanding that everybody agree on a common genesis block for the new chain
+  L2, we prevent the adversary to build his own history of Txs and enforce that
+  everybody start building on the new chain based on the same history of
+  transactions, i.e., starting from the same block originating from L1.
+  #+END_QUOTE
+
+  And here are some points that are not clear regarding these arguments:
+
+
+  - This is only a problem if the new set of rules permit a minority stake to
+    effectively create a long chain in ~R2~ - in which case they could do that
+    anyway.
+
+  - The slot at which the change will take place is agreed by the ~R1~ rules,
+    so an adversary cannot possibly choose a block before this slot to start
+    applying the new set of rules ~R2~.
 
 *** Answer
 
-* Why allowing proposals to be re-voted
+* Do we need to allow proposals to be re-voted
   What is the benefit of allowing an update proposal to have more than one
   voting period (when its voting period expires).
 
@@ -22,3 +65,11 @@ Questions and answers regarding the design of the update mechanism.
     - one for no quorum
 
 ***** Answer
+
+* Should votes be allowed on non-active update proposal
+  What happens with votes on non-active or rejected update proposals? It
+  seems that allowing it should be innocuous, whereas forbidding it might
+  make the system more complex for end users (when voting one needs to
+  *predict* the state of the SIP, which might not be even possible).
+
+*** Answer
