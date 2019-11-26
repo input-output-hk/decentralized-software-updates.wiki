@@ -20,3 +20,5 @@ Questions and answers regarding the design of the update mechanism.
 
     - one for no majority
     - one for no quorum
+
+***** Answer
