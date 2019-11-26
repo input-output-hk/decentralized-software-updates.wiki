@@ -1,0 +1,22 @@
+Questions and answers regarding the design of the update mechanism.
+
+* Should votes be allowed on non-active update proposal
+  What happens with votes on non-active or rejected update proposals? It
+  seems that allowing it should be innocuous, whereas forbidding it might
+  make the system more complex for end users (when voting one needs to
+  *predict* the state of the SIP, which might not be even possible).
+
+*** Answer
+
+* Why allowing proposals to be re-voted
+  What is the benefit of allowing an update proposal to have more than one
+  voting period (when its voting period expires).
+
+*** Answer
+
+*** Why having two different re-voting counters
+    Assuming re-voting proposals is needed: why do we need to have two counters
+    for re-voting:
+
+    - one for no majority
+    - one for no quorum
