@@ -73,6 +73,8 @@ Questions and answers regarding the design of the update mechanism.
   2. when the vote is stable?
   3. at the beginning of the voting period?
   4. at the end of the voting period?
+  5. when the end of the voting period is stable? (this is end of the voting
+     period + ~2k~)
 
 *** Answer?
     The problem with adding the stake either when the vote is cast or when it
@@ -86,10 +88,10 @@ Questions and answers regarding the design of the update mechanism.
     that we need to keep a snapshot of the stake for each active SIP. This
     increases the memory requirements for the system.
 
-    So considering the stake at the end of the voting period seems to be the
-    best option. A drawback with this option (and therefore with option 3)
-    however is that we need to perform an expensive computation at the end of
-    the voting period.
+    So considering the stake when the end of the voting period is stable seems
+    to be the best option. A drawback with this option (and therefore with
+    options 3 and 4 as well) however is that we need to perform an expensive
+    computation in one go.
 
 * Should votes be allowed on non-active update proposal
   What happens with votes on non-active or rejected update proposals? It
