@@ -66,6 +66,31 @@ Questions and answers regarding the design of the update mechanism.
 
 ***** Answer
 
+* Which stake should be considered when tallying a vote?
+
+  Should we consider the stake:
+  1. at the moment of casting the vote?
+  2. when the vote is stable?
+  3. at the beginning of the voting period?
+  4. at the end of the voting period?
+
+*** Answer?
+    The problem with adding the stake either when the vote is cast or when it
+    becomes stable (options 1 and 2 above, respectively) is that the stake can
+    move, so this makes reasoning about percentage of total stake quite
+    difficult, and more importantly it can constitute an attack vector, where a
+    malicious party vote and then move the stake to another malicious party,
+    inflating the stake a proposal receives.
+
+    The problem with using the stake at the beginning of the voting period is
+    that we need to keep a snapshot of the stake for each active SIP. This
+    increases the memory requirements for the system.
+
+    So considering the stake at the end of the voting period seems to be the
+    best option. A drawback with this option (and therefore with option 3)
+    however is that we need to perform an expensive computation at the end of
+    the voting period.
+
 * Should votes be allowed on non-active update proposal
   What happens with votes on non-active or rejected update proposals? It
   seems that allowing it should be innocuous, whereas forbidding it might
