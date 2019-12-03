@@ -57,6 +57,16 @@ Questions and answers regarding the design of the update mechanism.
 
 *** Answer
 
+    Revoting gives a more flexibility since it allows for the edge cases where
+    there is no clear result (No Quorum and No Majority) to have a second chance.
+    We recognize that software updates are not an easy issue. These are technical
+    creatures that require time and expertise for making a final decision. In
+    particular, No Quorum revoting (i.e., the one based on a abstain majority) is
+    also used as an indirect way to request more time for review. If the
+    stakeholder is not yet sure for a proposal and requires more time to review and
+    think, then he/she can vote abstain. If the majority feels like this, then a
+    revoting will take place and thus more time will be given.
+
 *** Why having two different re-voting counters
     Assuming re-voting proposals is needed: why do we need to have two counters
     for re-voting:
