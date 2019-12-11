@@ -19,16 +19,22 @@ prototyping phase.
 
 **Iteration 1: Priviledge Delivery**
 1. :heavy_check_mark: Decentralized Software Updates for Stake Based Ledger Systems - Submit research paper on FC20
-1. :heavy_check_mark: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
-1. :hammer: Proof-of-Concept for testing via Abstract State Machines.
-2. [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
-
+2. :heavy_check_mark: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
 ***Ideation Phase***
 
-1. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
-4. :hammer: [Define and test properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
-5. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
-6. [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+3. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
+4. :hammer: [Define properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
+5. :hammer: [Proof-of-Concept for testing via Abstract State Machines.](https://github.com/input-output-hk/decentralized-software-updates/issues/98)
+6.  [Test properties of the Ideation phase.](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
+7. [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+8. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+
+***Software Update Benchmarking and paper Submission***
+1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
+1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
+1.  [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
+1. [Revise software updates paper and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
+1.  [Submit a paper to ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
 ***Implementation Phase***
 
