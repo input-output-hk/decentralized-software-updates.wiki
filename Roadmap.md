@@ -22,12 +22,12 @@ prototyping phase.
 2. :heavy_check_mark: [Benchmark `hedgehog` generators and compare them with `QuickCheck` ones.](https://github.com/input-output-hk/decentralized-software-updates/issues/42)
 ***Ideation Phase***
 
-3. :hammer: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
-4. :hammer: [Define properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
-5. :hammer: [Proof-of-Concept for testing via Abstract State Machines.](https://github.com/input-output-hk/decentralized-software-updates/issues/98)
-6.  [Test properties of the Ideation phase.](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
-7. [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
-8. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+3. :heavy_check_mark: [Implement Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/35)
+4. :heavy_check_mark: [Define properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
+5. :heavy_check_mark:: [Proof-of-Concept for testing via Abstract State Machines.](https://github.com/input-output-hk/decentralized-software-updates/issues/98)
+6. :heavy_check_mark:[Test properties of the Ideation phase.](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
+7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+8. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 ***Software Update Benchmarking and paper Submission***
 1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
