@@ -35,7 +35,8 @@ prototyping phase.
 1.  [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
 1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
-1. [Revise software updates paper and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
+1. :hammer:[Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
+1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
 ***Approval Phase***
