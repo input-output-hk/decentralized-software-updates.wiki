@@ -30,22 +30,17 @@ prototyping phase.
 8. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 ***Software Update Benchmarking and paper Submission***
+1. [Implement single-node benchmarking set-up](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
+1.  [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
 1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
-1.  [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1. [Revise software updates paper and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
-1.  [Submit a paper to ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
-
-***Implementation Phase***
-
-1. [Define properties of the Implementation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/57)
-8. [Implement Implementation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/60)
-9. [Write a formal spec/design document - Implementation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
 ***Approval Phase***
 
 1. [Define properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
-11. [Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
+11.:hammer:[Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 12. [Write a formal spec/design document - Approval Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Activation Phase***
