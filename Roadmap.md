@@ -42,7 +42,7 @@ prototyping phase.
 ***Approval Phase***
 
 1. [Define properties of the Approval phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
-11.:hammer:[Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
+11. :hammer:[Implement Approval phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 12. [Write a formal spec/design document - Approval Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Activation Phase***
