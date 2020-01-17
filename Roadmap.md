@@ -26,7 +26,7 @@ prototyping phase.
 4. :heavy_check_mark: [Define properties of the Ideation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
 5. :heavy_check_mark:: [Proof-of-Concept for testing via Abstract State Machines.](https://github.com/input-output-hk/decentralized-software-updates/issues/98)
 6. :heavy_check_mark:[Test properties of the Ideation phase.](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
-7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
+7. :hammer: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 8. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 ***Software Update Benchmarking and paper Submission***
