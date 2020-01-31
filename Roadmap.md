@@ -37,7 +37,7 @@ prototyping phase.
 1. :hammer:[Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
 1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
-1. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+1. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 
 ***Approval Phase***
