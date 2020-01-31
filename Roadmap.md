@@ -33,12 +33,11 @@ prototyping phase.
 1. [Implement single-node benchmarking set-up](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1.  [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
-1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
 1. :hammer:[Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
 1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
-
+1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
 
 ***Approval Phase***
 
@@ -49,7 +48,7 @@ prototyping phase.
 ***Activation Phase***
 
 1. [Define properties of the Activation phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
-14. [Implement Activation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
+14. :hammer:[Implement Activation phase and Test Properties](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 15. [Write a formal spec/design document - Activation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Priviledge Deliverables***
