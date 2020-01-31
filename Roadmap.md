@@ -28,7 +28,6 @@ prototyping phase.
 5. :heavy_check_mark:: [Proof-of-Concept for testing via Abstract State Machines.](https://github.com/input-output-hk/decentralized-software-updates/issues/98)
 6. :heavy_check_mark:[Test properties of the Ideation phase.](https://github.com/input-output-hk/decentralized-software-updates/issues/55)
 7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
-8. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 ***Software Update Benchmarking and paper Submission***
 1. [Implement single-node benchmarking set-up](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
@@ -38,6 +37,8 @@ prototyping phase.
 1. :hammer:[Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
 1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
+1. :hammer:[Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+
 
 ***Approval Phase***
 
