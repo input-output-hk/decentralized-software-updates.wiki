@@ -30,12 +30,13 @@ prototyping phase.
 7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Software Update Benchmarking and paper Submission***
-1. :hammer:[Implement single-node benchmarking set-up](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
-1.  :hammer:[Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
-1. [Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
-1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
-1.  [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
+1. [Write paper on update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/111)
+    1. :hammer: [Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
+    1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
+    1. :hammer:[Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
+    1. :question:[Implement single-node benchmarking set-up](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
+    1. [Submit a paper to Esorics 2020 or ACM CCS 2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 1. [Present the update mechanism to other IOHK stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 1. [Integrate ideation with consensus](https://github.com/input-output-hk/decentralized-software-updates/issues/100)
 
