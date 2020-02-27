@@ -30,7 +30,7 @@ prototyping phase.
 7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Software Update Benchmarking and paper Submission***
-1.  [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
+1.  :hammer: [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
 1. [Write paper on update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/111)
     1. :hammer: [Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
     1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
