@@ -1,5 +1,9 @@
 Questions that might be important and require some analysis.
 
+# What would be the incentive scheme for voting and upgrading
+
+See [this issue](https://github.com/input-output-hk/decentralized-software-updates/issues/117).
+
 # What happens if the software update is not available for download
 
 What happens if the software update is not available for download during the
