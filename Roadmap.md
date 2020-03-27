@@ -30,7 +30,7 @@ prototyping phase.
 7. :heavy_check_mark: [Write a formal spec/design document - Ideation Phase](https://github.com/input-output-hk/decentralized-software-updates/issues/33)
 
 ***Software Update Benchmarking and paper Submission***
-1.  :hammer: [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
+1.  :heavy_check_mark: [Prototype integration with consensus as a preparatory investigative task for iteration 2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
 1. [Write paper on update mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/111)
     1. :hammer: [Perform in-depth related work analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
     1. [Revise software updates paper based on comments and enhance with experimental results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
@@ -54,7 +54,7 @@ prototyping phase.
 
 ***Priviledge Deliverables***
 
-1. [Write validation criteria for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77) (D1.2 Validation Criteria (M30))
+1. :hammer: [Write validation criteria for the prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77) (D1.2 Validation Criteria (M30))
 19. [Write final report on architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78) (D4.3 Final Report on Architecture (M30))
 
 **Iteration 2: Network and Consensus**
