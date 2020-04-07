@@ -12,6 +12,7 @@
   - Quorum is adjusted at the end of the voting period.
   - Super-majority threshold seems to be fixed at 80%.
 - Voting stake is evaluated at the beginning of voting period.
+- Only a XTZ roll has a vote (currently 8k XTZ).
 - Replay protection of votes seems to be based on one vote per-baker,
   per-proposal, per-period.
 - Cancellations, security updates, and hot-fixes fall outside the update
