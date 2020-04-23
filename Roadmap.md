@@ -82,7 +82,7 @@ prototyping phase.
 
 1. Write an specification of the update mechanism, without treasury and
    delegation.
-    1. :hammer: Write an informal specification of the activation phase.
+    1. :heavy_check_mark: Write an informal specification of the activation phase.
 
 1. [Present the update mechanism to other IOHK
    stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
