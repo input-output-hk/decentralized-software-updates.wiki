@@ -80,27 +80,27 @@ prototyping phase.
     1. :heavy_check_mark: [Submit a paper to Esorics 2020 or ACM CCS
        2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
-1. Write an specification of the update mechanism, without treasury and
-   delegation.
-    1. :heavy_check_mark: Write an informal specification of the activation phase.
+1. :heavy_check_mark: Write an informal specification of the activation phase.
+
+1. :heavy_check_mark:[Implement Approval
+       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
+
+1. :heavy_check_mark:[Implement Activation
+       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 
 1. [Present the update mechanism to other IOHK
    stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
-    1. Incorporate feedback from the presentation.
-
-1. Finalize executable specification of the ledger rules
-    1. :heavy_check_mark:[Implement Approval
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
-    1. [Define and test properties of the Approval
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
-    1. [Define properties of the Activation
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
-    1. :hammer:[Implement Activation
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 
 1. :hammer: [Write validation criteria for the
    prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77)
    (D1.2 Validation Criteria (M30))
+
+1. Finalize executable specification of the ledger rules
+
+    1. [Define and test properties of the Approval
+       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
+    1. [Define properties of the Activation
+       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
 
 1. [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
