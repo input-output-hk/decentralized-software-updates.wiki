@@ -85,7 +85,7 @@ prototyping phase.
 1. :heavy_check_mark:[Implement Approval
        phase](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 
-1. :heavy_check_mark:[Implement Activation
+1. :hammer:[Implement Activation
        phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 
 1. [Present the update mechanism to other IOHK
@@ -95,21 +95,10 @@ prototyping phase.
    prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77)
    (D1.2 Validation Criteria (M30))
 
-1. Finalize executable specification of the ledger rules
-
-    1. [Define and test properties of the Approval
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/56)
-    1. [Define properties of the Activation
-       phase](https://github.com/input-output-hk/decentralized-software-updates/issues/58)
 
 1. [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
    (D4.3 Final Report on Architecture (M30))
-
-1. [Integrate the prototype with network and consensus
-   layers](https://github.com/input-output-hk/decentralized-software-updates/issues/75)
-    1. [Test the update mechanism prototype using
-       `ouroboros-network`](https://github.com/input-output-hk/decentralized-software-updates/issues/63)
 
 1. [Write final report on validation criteria testing
    results](https://github.com/input-output-hk/decentralized-software-updates/issues/82)
@@ -121,3 +110,13 @@ prototyping phase.
 
 1. [Incorporate delegation and
    treasury](https://github.com/input-output-hk/decentralized-software-updates/issues/74)
+
+1. Prototype milestones
+
+    1. Define properties to be tested via property based testing
+    2. Design new approach to property test the update mechanism
+    3. Pay technical debt
+    4. Test properties required by the consensus layer
+    5. Integrate with consensus and network layers
+    6. Perform tests, simulation and evaluation of the prototype
+    7. Incorporate delegation support for expert pools
