@@ -65,19 +65,19 @@ prototyping phase.
     investigative task for iteration
     2](https://github.com/input-output-hk/decentralized-software-updates/issues/79)
 
-1. :hammer: [Write paper on update
+1. :heavy_check_mark: [Write paper on update
    mechanism](https://github.com/input-output-hk/decentralized-software-updates/issues/111)
 
-    1. :hammer: [Perform in-depth related work
+    1. :heavy_check_mark: [Perform in-depth related work
     analysis](https://github.com/input-output-hk/decentralized-software-updates/issues/86)
 
-    1. [Revise software updates paper based on comments and enhance with
+    1. :heavy_check_mark: [Revise software updates paper based on comments and enhance with
        experimental
        results](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
-    1. :hammer:[Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
+    1. :heavy_check_mark: [Perform experimental evaluation for the paper](https://github.com/input-output-hk/decentralized-software-updates/issues/101)
 
-    1. [Submit a paper to Esorics 2020 or ACM CCS
+    1. :heavy_check_mark: [Submit a paper to Esorics 2020 or ACM CCS
        2020](https://github.com/input-output-hk/decentralized-software-updates/issues/102)
 
 1. Write an specification of the update mechanism, without treasury and
