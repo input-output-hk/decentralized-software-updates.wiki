@@ -113,10 +113,11 @@ prototyping phase.
 
 1. Prototype milestones
 
-    1. Define properties to be tested via property based testing
-    2. Design new approach to property test the update mechanism
-    3. Pay technical debt
-    4. Test properties required by the consensus layer
-    5. Integrate with consensus and network layers
-    6. Perform tests, simulation and evaluation of the prototype
-    7. Incorporate delegation support for expert pools
+    1. :heavy_check_mark: Design new approach to property test the update mechanism
+    1. :heavy_check_mark: Pay technical debt
+    1. :heavy_check_mark: Define and test basic liveness properties
+    1. :hammer: Define and test basic safety properties
+    1. Test properties required by the consensus layer
+    1. Integrate with consensus and network layers
+    1. Perform tests, simulation and evaluation of the prototype
+    1. Incorporate delegation support for expert pools
