@@ -85,7 +85,7 @@ prototyping phase.
 1. :heavy_check_mark:[Implement Approval
        phase](https://github.com/input-output-hk/decentralized-software-updates/issues/61)
 
-1. :hammer:[Implement Activation
+1. :heavy_check_mark: [Implement Activation
        phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 
 1. [Present the update mechanism to other IOHK
