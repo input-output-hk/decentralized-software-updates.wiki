@@ -36,7 +36,7 @@ As the reseach progresses we will incorporate its result into our prototype,
 and conversely, inform the reserachers of any insight gained during the
 prototyping phase.
 
-## Roadmap
+## Milestones
 
 1. :heavy_check_mark: Decentralized Software Updates for Stake Based Ledger
    Systems - Submit research paper on FC20
@@ -88,13 +88,25 @@ prototyping phase.
 1. :heavy_check_mark: [Implement Activation
        phase](https://github.com/input-output-hk/decentralized-software-updates/issues/62)
 
-1. [Present the update mechanism to other IOHK
-   stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+1. :heavy_check_mark: Design new approach to property test the update mechanism
+
+1. :heavy_check_mark: Define and test basic liveness properties
+
+1. :hammer: Define and test basic safety properties
 
 1. :hammer: [Write validation criteria for the
    prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77)
-   (D1.2 Validation Criteria (M30))
+   (D1.2 validation criteria (M30))
+   - Define __all__ the ledger properties we want to test.
+   - Define the validation criteria for the integration.
 
+1. Write tests to validate the property defined in deliverable D1.2
+
+1. Integrate with consensus
+    1. Test properties required by the consensus layer
+    1. Integrate with consensus and network layers
+
+1. Perform validation of the integrated prototype, as defined in D1.2
 
 1. [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
@@ -108,16 +120,10 @@ prototyping phase.
     implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/83)
     (D4.4 Report on Tools for Secure Ledger Systems (M36))
 
+## Nice to haves
+
+1. [Present the update mechanism to other IOHK
+   stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
+
 1. [Incorporate delegation and
    treasury](https://github.com/input-output-hk/decentralized-software-updates/issues/74)
-
-1. Prototype milestones
-
-    1. :heavy_check_mark: Design new approach to property test the update mechanism
-    1. :heavy_check_mark: Pay technical debt
-    1. :heavy_check_mark: Define and test basic liveness properties
-    1. :hammer: Define and test basic safety properties
-    1. Test properties required by the consensus layer
-    1. Integrate with consensus and network layers
-    1. Perform tests, simulation and evaluation of the prototype
-    1. Incorporate delegation support for expert pools
