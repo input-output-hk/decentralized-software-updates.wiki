@@ -92,15 +92,13 @@ prototyping phase.
 
 1. :heavy_check_mark: Define and test basic liveness properties
 
-1. :hammer: Define and test basic safety properties
+1. :heavy_check_mark: Define and test basic safety properties
 
 1. :hammer: [Write validation criteria for the
    prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77)
    (D1.2 validation criteria (M30))
    - Define __all__ the ledger properties we want to test.
    - Define the validation criteria for the integration.
-
-1. Write tests to validate the property defined in deliverable D1.2
 
 1. Integrate with consensus
     1. Test properties required by the consensus layer
