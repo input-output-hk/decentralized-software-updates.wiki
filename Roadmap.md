@@ -100,7 +100,7 @@ prototyping phase.
    - Define __all__ the ledger properties we want to test.
    - Define the validation criteria for the integration.
 
-1. Integrate with consensus
+1. :hammer: Integrate with consensus
     1. Test properties required by the consensus layer
     1. Integrate with consensus and network layers
 
