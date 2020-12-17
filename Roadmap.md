@@ -100,9 +100,9 @@ prototyping phase.
    - Define __all__ the ledger properties we want to test.
    - Define the validation criteria for the integration.
 
-1. :hammer: Integrate with consensus
-    1. Test properties required by the consensus layer
-    1. Integrate with consensus and network layers
+1. :hammer: [Integrate the prototype with Cardano](https://github.com/input-output-hk/decentralized-software-updates/projects/2)
+
+1. Unify all the papers and deliverables in a design document.
 
 1. Perform validation of the integrated prototype, as defined in D1.2
 
