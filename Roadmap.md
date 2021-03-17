@@ -94,17 +94,17 @@ prototyping phase.
 
 1. :heavy_check_mark: Define and test basic safety properties
 
-1. :hammer: [Write validation criteria for the
+1. :heavy_check_mark: [Write validation criteria for the
    prototype](https://github.com/input-output-hk/decentralized-software-updates/issues/77)
    (D1.2 validation criteria (M30))
    - Define __all__ the ledger properties we want to test.
    - Define the validation criteria for the integration.
 
-1. :hammer: [Integrate the prototype with Cardano](https://github.com/input-output-hk/decentralized-software-updates/projects/2)
+1. :heavy_check_mark: [Integrate the prototype with Cardano](https://github.com/input-output-hk/decentralized-software-updates/projects/2)
 
-1. Unify all the papers and deliverables in a design document.
+1. :hammer: Unify all the papers and deliverables in a design document.
 
-1. Perform validation of the integrated prototype, as defined in D1.2
+1. :hammer: Perform validation of the integrated prototype, as defined in D1.2
 
 1. [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
