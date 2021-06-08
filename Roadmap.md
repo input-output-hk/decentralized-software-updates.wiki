@@ -104,7 +104,7 @@ prototyping phase.
 
 1. :hammer: Unify all the papers and deliverables in a design document.
 
-1. :hammer: Perform validation of the integrated prototype, as defined in D1.2
+1. :heavy_check_mark: Perform validation of the integrated prototype, as defined in D1.2
 
 1. [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
