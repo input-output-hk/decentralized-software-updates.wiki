@@ -106,7 +106,7 @@ prototyping phase.
 
 1. :heavy_check_mark: Perform validation of the integrated prototype, as defined in D1.2
 
-1. [Write final report on
+1. :heavy_check_mark: [Write final report on
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
    (D4.3 Final Report on Architecture (M30))
 
