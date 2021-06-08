@@ -110,17 +110,17 @@ prototyping phase.
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
    (D4.3 Final Report on Architecture (M30))
 
-1. [Write final report on validation criteria testing
+1. :hammer: [Write final report on validation criteria testing
    results](https://github.com/input-output-hk/decentralized-software-updates/issues/82)
    (D1.3 Use Case Validation (M36))
 
-1.  [Write final report on prototype
+1.  :hammer: [Write final report on prototype
     implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/83)
     (D4.4 Report on Tools for Secure Ledger Systems (M36))
 
 ## Nice to haves
 
-1. [Present the update mechanism to other IOHK
+1. :heavy_check_mark: [Present the update mechanism to other IOHK
    stakeholders](https://github.com/input-output-hk/decentralized-software-updates/issues/59)
 
 1. [Incorporate delegation and
