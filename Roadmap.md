@@ -10,7 +10,7 @@ revolves among three main topics:
    allow us to fulfill the core requirements for the Priviledge project.
 
 2. **Network and consensus** : provide a *networked version* of the prototype
-   along with a basic *ledger consensus* mechanism. The reason is to test the
+   along with a basic *ledger consensus* mechanism. This will allow us is to test the
    prototype in a networked environment.
 
 3. **Delegation and treasury** : enhance the prototype from the previous
@@ -32,8 +32,8 @@ implementation work carried out in this repository:
   requiring the updated ledger to have the same common-prefix and chain-growth
   parameters as the original one)
 
-As the reseach progresses we will incorporate its result into our prototype,
-and conversely, inform the reserachers of any insight gained during the
+As the research progresses we will incorporate its result into our prototype,
+and conversely, inform the researchers of any insight gained during the
 prototyping phase.
 
 ## Milestones
