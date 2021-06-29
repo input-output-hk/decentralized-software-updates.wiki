@@ -110,11 +110,11 @@ prototyping phase.
    architecture](https://github.com/input-output-hk/decentralized-software-updates/issues/78)
    (D4.3 Final Report on Architecture (M30))
 
-1. :hammer: [Write final report on validation criteria testing
+1. :heavy_check_mark: [Write final report on validation criteria testing
    results](https://github.com/input-output-hk/decentralized-software-updates/issues/82)
    (D1.3 Use Case Validation (M36))
 
-1.  :hammer: [Write final report on prototype
+1.  :heavy_check_mark: [Write final report on prototype
     implementation](https://github.com/input-output-hk/decentralized-software-updates/issues/83)
     (D4.4 Report on Tools for Secure Ledger Systems (M36))
 
