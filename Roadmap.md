@@ -102,7 +102,7 @@ prototyping phase.
 
 1. :heavy_check_mark: [Integrate the prototype with Cardano](https://github.com/input-output-hk/decentralized-software-updates/projects/2)
 
-1. :hammer: Unify all the papers and deliverables in a design document.
+1. :heavy_check_mark: Unify all the papers and deliverables in a design document.
 
 1. :heavy_check_mark: Perform validation of the integrated prototype, as defined in D1.2
 
